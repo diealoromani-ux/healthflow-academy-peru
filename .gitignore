@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+dist
+.vercel
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.playwright-mcp
+coverage
+tsconfig.tsbuildinfo
